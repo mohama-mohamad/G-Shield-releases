@@ -1,2 +1,80 @@
-# G-Shield-releases
-G-Shield downloads
+# G-Shield
+
+**Finds programs that a virus hid and renamed with a leading `g`, and restores the originals — safely, with full undo.**
+
+[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/G-Shield-releases?label=latest%20release&color=0089A7)](https://github.com/mohama-mohamad/G-Shield-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows-0C223E)](#requirements)
+[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-00C8E6)](https://www.mmouhamad.com/)
+
+This repository hosts only the **ready-to-run application** for download. It is not the source
+code repository — the project itself is developed privately and does not live here.
+
+---
+
+## The problem it solves
+
+A well-known virus family infects a PC by renaming every program it finds — `name.exe` becomes
+`gname.exe`, hidden with the Hidden and System attributes — and dropping a copy of itself under the
+original name instead. Running "your program" actually runs the virus, which then launches the real
+one so nothing looks wrong. Simply un-hiding files afterward does **not** fix this: the file with the
+original name is still the virus, and the real program is the hidden `g`-file.
+
+G-Shield tells the two apart, quarantines the virus, and restores your original files under their
+real names — never the other way around.
+
+## Screenshots
+
+| Scan and repair | Quarantine |
+|:---:|:---:|
+| ![Scan and repair](images/scan-and-repair.png) | ![Quarantine](images/quarantine.png) |
+
+| Protection | About |
+|:---:|:---:|
+| ![Protection](images/protection.png) | ![About](images/about.png) |
+
+| File attributes | History and undo |
+|:---:|:---:|
+| ![File attributes](images/file-attributes.png) | ![History and undo](images/history-and-undo.png) |
+
+## Features
+
+- **Read-only scanning** — nothing is changed until you approve a repair.
+- **Evidence-based detection** — a hidden `g`-file is only treated as a virus copy with real
+  evidence (a matching signature, a duplicate, an empty decoy, or code repeated across several
+  different hidden originals); an ambiguous pair is reported, never auto-repaired.
+- **Quarantine, not deletion** — removed files are scrambled and kept, never deleted outright.
+- **One-click undo** — every repair session can be fully reversed from the History tab.
+- **Real-time alerts** — a notification appears the moment a hidden `g`-file shows up on a watched drive.
+- **Automatic scanning of new drives** — a freshly connected USB drive is scanned on its own.
+- **Virus signature exchange** — import or export confirmed signatures to share between machines.
+- **Microsoft Defender integration** — check any result with Defender directly from the app.
+- **File attributes tool** — find and change Hidden / System / Read-only / Archive on any files.
+- **Portable mode** — keep all data next to the program instead of your user profile.
+- **Signed automatic updates** — the app checks for new releases in the background and installs
+  them silently; only a release signed with the developer's private key is ever accepted.
+
+## Download
+
+Get the latest version from the **[Releases page](https://github.com/mohama-mohamad/G-Shield-releases/releases/latest)**:
+
+- `GShield.exe` — the desktop application.
+- `gshield-cli.exe` — the same engine from the command line, for scripting and WinPE boot media.
+
+No installer is required — download and run. The app keeps itself updated afterward.
+
+## Requirements
+
+Windows 10 or later, with .NET Framework 4.x (included in Windows by default).
+
+## Good to know
+
+- G-Shield is **not an antivirus**. Keep Microsoft Defender (or your usual antivirus) enabled —
+  G-Shield specifically targets this one virus family and its renaming behavior.
+- The application is not code-signed with a commercial certificate, so Windows SmartScreen may warn
+  on first run. Updates, once installed, are verified against a private signing key before they are
+  ever applied.
+- Real-time alerts work only while G-Shield is running; it has no background service.
+
+## Developer
+
+[Mohamad Mohamad](https://www.mmouhamad.com/)

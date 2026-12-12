@@ -36,22 +36,32 @@ real names — never the other way around.
 |:---:|:---:|
 | ![File attributes](images/file-attributes.png) | ![History and undo](images/history-and-undo.png) |
 
+A connected USB drive is scanned automatically, with its own notification styled like the rest of
+the app instead of a plain system popup:
+
+![USB notification](images/usb-notification.png)
+
 ## Features
 
 - **Read-only scanning** — nothing is changed until you approve a repair.
 - **Evidence-based detection** — a hidden `g`-file is only treated as a virus copy with real
   evidence (a matching signature, a duplicate, an empty decoy, or code repeated across several
   different hidden originals); an ambiguous pair is reported, never auto-repaired.
+- **Automatic USB protection** — a newly connected drive is scanned the moment it appears. Anything
+  G-Shield is already confident about (a matching virus signature, or a safe restore of your own
+  hidden/duplicate/empty-decoy file) is repaired immediately and automatically; anything less
+  certain is only reported, with a notification asking you to review it.
 - **Quarantine, not deletion** — removed files are scrambled and kept, never deleted outright.
 - **One-click undo** — every repair session can be fully reversed from the History tab.
 - **Real-time alerts** — a notification appears the moment a hidden `g`-file shows up on a watched drive.
-- **Automatic scanning of new drives** — a freshly connected USB drive is scanned on its own.
 - **Virus signature exchange** — import or export confirmed signatures to share between machines.
 - **Microsoft Defender integration** — check any result with Defender directly from the app.
 - **File attributes tool** — find and change Hidden / System / Read-only / Archive on any files.
 - **Portable mode** — keep all data next to the program instead of your user profile.
 - **Signed automatic updates** — the app checks for new releases in the background and installs
   them silently; only a release signed with the developer's private key is ever accepted.
+- **Consistent, native-feeling design** — dialogs and notifications are styled like the rest of the
+  app instead of plain Windows popups.
 
 ## Download
 

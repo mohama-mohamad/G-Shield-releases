@@ -46,18 +46,26 @@ the app instead of a plain system popup:
 - **Read-only scanning** — nothing is changed until you approve a repair.
 - **Evidence-based detection** — a hidden `g`-file is only treated as a virus copy with real
   evidence (a matching signature, a duplicate, an empty decoy, or code repeated across several
-  different hidden originals); an ambiguous pair is reported, never auto-repaired.
+  different hidden originals); an ambiguous pair is reported, never auto-repaired. Common GNU/Unix
+  tool pairs (`gzip`/`zip`, `gawk`/`awk`, ...) are never flagged on a name or size heuristic alone.
 - **Automatic USB protection** — a newly connected drive is scanned the moment it appears. Anything
   G-Shield is already confident about (a matching virus signature, or a safe restore of your own
   hidden/duplicate/empty-decoy file) is repaired immediately and automatically; anything less
   certain is only reported, with a notification asking you to review it.
-- **Quarantine, not deletion** — removed files are scrambled and kept, never deleted outright.
+- **Scheduled daily scan** — every drive is scanned once a day in the background, on by default.
+- **Quarantine, not deletion** — removed files are scrambled and kept, never deleted outright. The
+  Quarantine tab can also open the repaired original's folder directly, not only restore the virus.
 - **One-click undo** — every repair session can be fully reversed from the History tab.
 - **Real-time alerts** — a notification appears the moment a hidden `g`-file shows up on a watched drive.
 - **Virus signature exchange** — import or export confirmed signatures to share between machines.
 - **Microsoft Defender integration** — check any result with Defender directly from the app.
 - **File attributes tool** — find and change Hidden / System / Read-only / Archive on any files.
-- **Portable mode** — keep all data next to the program instead of your user profile.
+- **Self-install / uninstall** — adds G-Shield to the Start Menu and Windows' Apps list with one
+  click, no admin rights needed; portable mode is still available if you'd rather not install it.
+- **Headless protection** — `gshield-cli watch` gives the same real-time repair-or-report behavior
+  with no GUI, for a server or a scheduled task.
+- **Event Log audit trail** — every automatic repair and every finding left for review is recorded
+  in the Windows Event Log, so there's a record even with the app closed.
 - **Signed automatic updates** — the app checks for new releases in the background and installs
   them silently; only a release signed with the developer's private key is ever accepted.
 - **Consistent, native-feeling design** — dialogs and notifications are styled like the rest of the
@@ -67,8 +75,10 @@ the app instead of a plain system popup:
 
 Get the latest version from the **[Releases page](https://github.com/mohama-mohamad/G-Shield-releases/releases/latest)**:
 
-- `GShield.exe` — the desktop application.
-- `gshield-cli.exe` — the same engine from the command line, for scripting and WinPE boot media.
+- `GShield.exe` — the desktop application. Run it directly (portable), or use Settings → Install to
+  add it to the Start Menu and Windows' Apps list.
+- `gshield-cli.exe` — the same engine from the command line, for scripting, `watch`-mode protection,
+  and WinPE boot media.
 
 No installer is required — download and run. The app keeps itself updated afterward.
 

@@ -1,3 +1,5 @@
+<p align="center"><img src="images/icon.png" alt="G-Shield icon" width="128"></p>
+
 # G-Shield
 
 **Finds programs that a virus hid and renamed with a leading `g`, and restores the originals — safely, with full undo.**

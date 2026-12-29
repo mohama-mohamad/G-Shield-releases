@@ -2,9 +2,9 @@
 
 **Finds programs that a virus hid and renamed with a leading `g`, and restores the originals — safely, with full undo.**
 
-[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/G-Shield-releases?label=latest%20release&color=0089A7)](https://github.com/mohama-mohamad/G-Shield-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows-0C223E)](#requirements)
-[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-00C8E6)](https://www.mmouhamad.com/)
+[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/G-Shield-releases?label=latest%20release&color=E3B04B)](https://github.com/mohama-mohamad/G-Shield-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows-0E1A30)](#requirements)
+[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-E3B04B)](https://www.mmouhamad.com/)
 
 This repository hosts only the **ready-to-run application** for download. It is not the source
 code repository — the project itself is developed privately and does not live here.
@@ -24,6 +24,8 @@ real names — never the other way around.
 
 ## Screenshots
 
+New in 1.2.4: a navy and gold look with its own title bar, dialogs and notifications, in dark or light.
+
 | Scan and repair | Quarantine |
 |:---:|:---:|
 | ![Scan and repair](images/scan-and-repair.png) | ![Quarantine](images/quarantine.png) |
@@ -40,6 +42,10 @@ A connected USB drive is scanned automatically, with its own notification styled
 the app instead of a plain system popup:
 
 ![USB notification](images/usb-notification.png)
+
+Questions and warnings use the same style:
+
+![Confirmation dialog](images/confirm-dialog.png)
 
 ## Features
 
@@ -68,8 +74,11 @@ the app instead of a plain system popup:
   in the Windows Event Log, so there's a record even with the app closed.
 - **Signed automatic updates** — the app checks for new releases in the background and installs
   them silently; only a release signed with the developer's private key is ever accepted.
-- **Consistent, native-feeling design** — dialogs and notifications are styled like the rest of the
-  app instead of plain Windows popups.
+- **Consistent design** — a navy and gold theme (dark by default, light optional) across the window,
+  title bar, dialogs, notifications and tray menu.
+- **Keeps protecting when closed** — closing the window leaves G-Shield next to the clock; use Exit on
+  its icon to quit, or turn this off in Protection.
+- **Quick input** — press Enter to scan or search, or drop a folder onto the results table.
 
 ## Download
 
